@@ -2,17 +2,17 @@
 
 .games { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1.3rem; }
 
-.game { display: flex; flex-direction: column; padding: 0; overflow: hidden; color: var(--text); }
+.game { display: flex; flex-direction: column; padding: 0; overflow: hidden; color: var(--md-sys-color-on-surface); }
 .game:hover { text-decoration: none; }
 .game-body { padding: 1.2rem 1.4rem 1.3rem; display: flex; flex-direction: column; flex: 1; }
-.game-body h2 { font-size: 1.3rem; margin-bottom: .4rem; }
-.game-body p { color: var(--muted); font-size: .94rem; flex: 1; }
+.game-body h2 { font-size: 1.375rem; line-height: 1.75rem; font-weight: 400; margin-bottom: .4rem; }
+.game-body p { color: var(--md-sys-color-on-surface-variant); font-size: .94rem; flex: 1; }
 .game-foot { display: flex; justify-content: space-between; align-items: center; gap: .6rem; margin-top: .4rem; }
-.play { font-weight: 600; color: var(--primary); display: inline-flex; gap: .4rem; align-items: center; }
+.play { font-weight: 500; color: var(--md-sys-color-primary); display: inline-flex; gap: .4rem; align-items: center; }
 .play i { transition: transform .2s; }
 .game:hover .play i { transform: translateX(5px); }
 
-/* "copertina" a quadretti, come un foglio di quaderno */
+/* "copertina" a quadretti, come un foglio di quaderno (colori di contenuto: la carta) */
 .game-art {
   position: relative; height: 150px; display: grid; place-items: center;
   background-color: #fbfbf7;
@@ -20,10 +20,10 @@
     linear-gradient(rgba(80, 110, 200, .14) 1px, transparent 1px),
     linear-gradient(90deg, rgba(80, 110, 200, .14) 1px, transparent 1px);
   background-size: 18px 18px;
-  border-bottom: 1px solid var(--border);
+  border-bottom: 1px solid var(--md-sys-color-outline-variant);
 }
 .game-art::after { content: ''; position: absolute; top: 0; bottom: 0; left: 38px; width: 2px; background: rgba(230, 80, 90, .35); }
-.game-art span { font-size: 3.6rem; filter: drop-shadow(0 6px 10px rgba(0, 0, 0, .18)); transition: transform .4s cubic-bezier(.2, 1.4, .4, 1); }
+.game-art span { font-size: 3.6rem; transition: transform .4s cubic-bezier(.2, 1.4, .4, 1); }
 .game:hover .game-art span { transform: scale(1.15) rotate(-8deg); }
 .game-art.golf { background-color: #f3fbf1; }
 .game-art.boat { background-color: #eef8fb; }

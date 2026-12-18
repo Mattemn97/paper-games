@@ -720,7 +720,7 @@
                 ctx.stroke();
             }
 
-            ctx.font = `bold ${cellSize * 0.55}px 'Inter', sans-serif`;
+            ctx.font = `bold ${cellSize * 0.55}px 'Roboto Flex', sans-serif`;
             ctx.textAlign = 'center';
             ctx.textBaseline = 'middle';
 
@@ -745,7 +745,7 @@
                 ctx.lineTo(bx - cellSize * 0.3, by);
                 ctx.fill();
                 ctx.fillStyle = '#ffffff';
-                ctx.font = `bold ${cellSize * 0.35}px 'Inter'`;
+                ctx.font = `bold ${cellSize * 0.35}px 'Roboto Flex'`;
                 ctx.fillText('🚩', bx, by + 2);
             }
 
@@ -786,7 +786,7 @@
                 ctx.fillStyle = '#94a3b8';
                 ctx.fillRect(holePos.c * cellSize + 2, holePos.r * cellSize + 2, cellSize - 4, cellSize - 4);
                 ctx.fillStyle = '#0f172a';
-                ctx.font = `bold ${cellSize * 0.5}px 'Inter'`;
+                ctx.font = `bold ${cellSize * 0.5}px 'Roboto Flex'`;
                 ctx.fillText('🚢', holeX, holeY);
             } else {
                 ctx.fillStyle = '#0f172a';
